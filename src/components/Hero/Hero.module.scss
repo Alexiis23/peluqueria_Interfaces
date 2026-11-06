@@ -1,0 +1,174 @@
+@use '../../styles/variables' as *;
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $color-bg-dark;
+  overflow: hidden;
+  padding-top: $header-height;
+}
+
+// ========================
+// Gradiente dorado de fondo
+// ========================
+.gradientOverlay {
+  position: absolute;
+  bottom: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120%;
+  height: 60%;
+  background: radial-gradient(
+    ellipse at center bottom,
+    rgba($color-gold, 0.08) 0%,
+    rgba($color-gold, 0.03) 35%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+// ========================
+// Contenido
+// ========================
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+// ========================
+// Subtítulo
+// ========================
+.subtitle {
+  font-family: $font-nav;
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 4px;
+  color: $color-gold;
+  margin-bottom: 2rem;
+  opacity: 0.85;
+}
+
+// ========================
+// Título principal
+// ========================
+.title {
+  font-family: $font-heading;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: $color-text-light;
+  margin-bottom: 1.8rem;
+}
+
+.titleGold {
+  color: $color-gold;
+  font-style: italic;
+}
+
+// ========================
+// Descripción
+// ========================
+.description {
+  font-family: $font-body;
+  font-size: 0.85rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: $color-text-muted;
+  margin-bottom: 2.5rem;
+}
+
+// ========================
+// Botones
+// ========================
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3.5rem;
+}
+
+.btnExplorar,
+.btnReservar {
+  font-family: $font-nav;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  padding: 0.75rem 1.8rem;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btnExplorar {
+  color: $color-text-light;
+  border: 1px solid $color-border;
+
+  &:hover {
+    border-color: $color-text-muted;
+    color: $color-white;
+  }
+}
+
+.btnIcon {
+  font-size: 0.75rem;
+  margin-top: 1px;
+}
+
+.btnReservar {
+  color: $color-text-light;
+  border: 1px solid $color-border;
+
+  &:hover {
+    background-color: $color-gold;
+    border-color: $color-gold;
+    color: $color-bg-dark;
+  }
+}
+
+// ========================
+// Stats
+// ========================
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  color: $color-gold;
+  font-size: 0.75rem;
+}
+
+.statText {
+  font-family: $font-body;
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: $color-text-muted;
+  letter-spacing: 0.5px;
+}
+
+.statDivider {
+  width: 1px;
+  height: 14px;
+  background-color: rgba($color-text-muted, 0.3);
+}

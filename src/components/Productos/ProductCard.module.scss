@@ -1,0 +1,244 @@
+@use '../../styles/variables' as *;
+
+.card {
+  background-color: #121210;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: rgba($color-gold, 0.25);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  }
+}
+
+// ========================
+// Badges superiores
+// ========================
+.badgesRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.badgeHighlight {
+  background-color: #d4a743;
+  color: #111110;
+  font-family: $font-nav;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.badgeStock {
+  background-color: rgba(14, 68, 45, 0.7);
+  color: #2ed573;
+  border: 1px solid rgba(46, 213, 115, 0.2);
+  font-family: $font-nav;
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 0.25rem 0.6rem;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+// ========================
+// Mockup del Producto
+// ========================
+.imageWrapper {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+
+.productVisual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #1f1f1d, #0d0d0c);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.6);
+  color: $color-gold;
+  text-align: center;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 20%;
+    width: 25%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.06),
+      transparent
+    );
+    pointer-events: none;
+  }
+}
+
+// Formas de envases
+.jar {
+  width: 120px;
+  height: 95px;
+  border-radius: 12px;
+}
+
+.jar-tall {
+  width: 125px;
+  height: 110px;
+  border-radius: 14px;
+}
+
+.pump-bottle {
+  width: 65px;
+  height: 135px;
+  border-radius: 10px;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 28px;
+    height: 14px;
+    background: #2b2b28;
+    border-radius: 4px 4px 0 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+.duo-bottles {
+  width: 100px;
+  height: 130px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #1a1a18 48%, #0d0d0c 52%);
+}
+
+.productBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.5rem;
+}
+
+.brandName {
+  font-family: $font-heading;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #e5b955;
+}
+
+.productShortName {
+  font-family: $font-nav;
+  font-size: 0.55rem;
+  letter-spacing: 1px;
+  color: #c0b9a8;
+  max-width: 90px;
+  line-height: 1.2;
+}
+
+// ========================
+// Info del producto
+// ========================
+.info {
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  font-family: $font-body;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: $color-text-light;
+  margin-bottom: 0.4rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.description {
+  font-size: 0.72rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: $color-text-muted;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// ========================
+// Fila de precio
+// ========================
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.priceLabel {
+  font-family: $font-nav;
+  font-size: 0.65rem;
+  letter-spacing: 1.5px;
+  color: rgba($color-text-muted, 0.7);
+}
+
+.priceValue {
+  font-family: $font-nav;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: $color-gold;
+  letter-spacing: 0.5px;
+}
+
+// ========================
+// Botón Añadir al Carrito
+// ========================
+.btnCart {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 0.7rem 0.5rem;
+  color: $color-text-light;
+  font-family: $font-nav;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $color-gold;
+    border-color: $color-gold;
+    color: $color-bg-dark;
+  }
+}
+
+.cartIcon {
+  font-size: 0.95rem;
+}
+

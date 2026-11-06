@@ -1,0 +1,223 @@
+@use '../../styles/variables' as *;
+
+.footer {
+  background-color: darken($color-bg-dark, 1%);
+  border-top: 1px solid rgba($color-gold, 0.08);
+  padding-top: 4rem;
+}
+
+// ========================
+// Container principal
+// ========================
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem 3rem;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+
+  @media (max-width: $bp-md) {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  @media (max-width: $bp-sm) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+// ========================
+// Columnas
+// ========================
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.columnTitle {
+  font-family: $font-nav;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: $color-text-light;
+  margin-bottom: 1.5rem;
+}
+
+// ========================
+// Logo del footer
+// ========================
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.logoIcon {
+  font-size: 1.2rem;
+  color: $color-gold;
+}
+
+.logoText {
+  font-family: $font-nav;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: $color-text-light;
+}
+
+.logoDescription {
+  font-size: 0.8rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: $color-text-muted;
+  margin-bottom: 1.5rem;
+}
+
+// ========================
+// Redes sociales
+// ========================
+.socials {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba($color-gold, 0.2);
+  border-radius: 50%;
+  color: $color-text-muted;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: $color-gold;
+    border-color: $color-gold;
+    color: $color-bg-dark;
+  }
+}
+
+// ========================
+// Listas de enlaces
+// ========================
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+
+  a {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: $color-text-muted;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $color-gold;
+    }
+  }
+}
+
+// ========================
+// Horario
+// ========================
+.scheduleList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+}
+
+.scheduleDay {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: $color-text-light;
+}
+
+.scheduleTime {
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: $color-text-muted;
+}
+
+// ========================
+// Contacto
+// ========================
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  span {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: $color-text-muted;
+    line-height: 1.5;
+  }
+}
+
+.contactIcon {
+  font-size: 1rem;
+  color: $color-gold;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+// ========================
+// Barra inferior
+// ========================
+.bottom {
+  border-top: 1px solid rgba($color-gold, 0.08);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: $bp-sm) {
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+  }
+
+  p {
+    font-size: 0.7rem;
+    font-weight: 300;
+    color: $color-text-muted;
+    letter-spacing: 0.5px;
+  }
+}
+
+.bottomLinks {
+  display: flex;
+  gap: 1.5rem;
+
+  a {
+    font-size: 0.7rem;
+    font-weight: 300;
+    color: $color-text-muted;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $color-gold;
+    }
+  }
+}
+

@@ -1,0 +1,207 @@
+@use '../../styles/variables' as *;
+
+.auth {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $color-bg-dark;
+  padding: calc($header-height + 2rem) 1.5rem 3rem;
+}
+
+// ========================
+// Tarjeta principal
+// ========================
+.card {
+  width: 100%;
+  max-width: 420px;
+  background-color: rgba($color-gold, 0.02);
+  border: 1px solid rgba($color-gold, 0.1);
+  border-radius: 6px;
+  padding: 2.5rem 2rem;
+}
+
+// ========================
+// Logo
+// ========================
+.logoArea {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.logoIcon {
+  font-size: 1.3rem;
+  color: $color-gold;
+}
+
+.logoText {
+  font-family: $font-nav;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: $color-text-light;
+}
+
+// ========================
+// Tabs
+// ========================
+.tabs {
+  display: flex;
+  border-bottom: 1px solid rgba($color-gold, 0.1);
+  margin-bottom: 2rem;
+}
+
+.tab {
+  flex: 1;
+  padding: 0.75rem 0;
+  font-family: $font-nav;
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  color: $color-text-muted;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    color: $color-text-light;
+  }
+}
+
+.tabActive {
+  color: $color-gold;
+  border-bottom-color: $color-gold;
+}
+
+// ========================
+// Formulario
+// ========================
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  font-family: $font-nav;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: $color-text-muted;
+}
+
+.input {
+  font-family: $font-body;
+  font-size: 0.85rem;
+  font-weight: 300;
+  color: $color-text-light;
+  background-color: rgba($color-gold, 0.04);
+  border: 1px solid rgba($color-gold, 0.15);
+  border-radius: 3px;
+  padding: 0.7rem 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+
+  &::placeholder {
+    color: rgba($color-text-muted, 0.5);
+  }
+
+  &:focus {
+    border-color: $color-gold;
+    background-color: rgba($color-gold, 0.06);
+  }
+}
+
+.inputError {
+  border-color: #c94c4c;
+
+  &:focus {
+    border-color: #e06060;
+  }
+}
+
+.error {
+  font-size: 0.7rem;
+  font-weight: 300;
+  color: #e06060;
+  margin-top: 0.1rem;
+}
+
+// ========================
+// Link olvidaste contraseña
+// ========================
+.forgotLink {
+  font-size: 0.72rem;
+  font-weight: 300;
+  color: $color-text-muted;
+  text-decoration: none;
+  text-align: right;
+  margin-top: -0.4rem;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: $color-gold;
+  }
+}
+
+// ========================
+// Botón submit
+// ========================
+.submitBtn {
+  font-family: $font-nav;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: $color-bg-dark;
+  background-color: $color-gold;
+  border: 1px solid $color-gold;
+  border-radius: 3px;
+  padding: 0.8rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: $color-gold-light;
+    border-color: $color-gold-light;
+  }
+}
+
+// ========================
+// Toggle login/registro
+// ========================
+.switchText {
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 300;
+  color: $color-text-muted;
+  margin-top: 1.8rem;
+}
+
+.switchBtn {
+  background: none;
+  border: none;
+  color: $color-gold;
+  font-size: 0.78rem;
+  font-weight: 400;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: $color-gold-light;
+  }
+}
+

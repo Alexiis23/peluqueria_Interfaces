@@ -1,0 +1,43 @@
+export const PRODUCTOS_DATA = [
+  {
+    id: 'truss-miracle-mask',
+    name: 'TRUSS MIRACLE MASK',
+    description: 'Tratamiento intensivo de recuperación...',
+    badge: 'BESTSELLER',
+    inStock: true,
+    price: '44.00€',
+    category: 'Mascarilla',
+    type: 'jar',
+  },
+  {
+    id: 'truss-net-mask',
+    name: 'TRUSS NET MASK...',
+    description: 'Mascarilla efecto telaraña inteligente que...',
+    badge: 'EXCLUSIVO',
+    inStock: true,
+    price: '42.00€',
+    category: 'Mascarilla',
+    type: 'jar-tall',
+  },
+  {
+    id: 'truss-night-spa-serum',
+    name: 'TRUSS NIGHT SPA SERUM',
+    description: 'Tratamiento nocturno a base de cera...',
+    badge: 'TOP VENTAS',
+    inStock: true,
+    price: '38.00€',
+    category: 'Serum',
+    type: 'pump-bottle',
+  },
+  {
+    id: 'truss-ultra-hydration',
+    name: 'TRUSS ULTRA HYDRATION...',
+    description: 'Acondicionador reparador profundo y...',
+    badge: 'NUEVO',
+    inStock: true,
+    price: '31.00€',
+    category: 'Dúo Cuidado',
+    type: 'duo-bottles',
+  },
+];
+

@@ -1,0 +1,33 @@
+// ========================
+// Paleta de colores
+// ========================
+$color-bg-dark: #0a0a08;
+$color-bg-hero: #111110;
+$color-gold: #c9a84c;
+$color-gold-light: #e2c96d;
+$color-gold-dark: #3a3020;
+$color-text-light: #e8e4dc;
+$color-text-muted: #a09a8e;
+$color-border: rgba(201, 168, 76, 0.25);
+$color-white: #ffffff;
+
+// ========================
+// Tipografía
+// ========================
+$font-heading: 'Playfair Display', serif;
+$font-body: 'Inter', sans-serif;
+$font-nav: 'Inter', sans-serif;
+
+// ========================
+// Espaciado
+// ========================
+$header-height: 72px;
+
+// ========================
+// Breakpoints (complementan Bootstrap)
+// ========================
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+
