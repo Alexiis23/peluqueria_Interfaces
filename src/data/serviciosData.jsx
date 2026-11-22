@@ -1,3 +1,19 @@
+/**
+ * ==============================================================================
+ * ARCHIVO DE DATOS: serviciosData.jsx
+ * ==============================================================================
+ * ¿QUÉ HACE ESTE ARCHIVO?
+ * Centraliza la información estática del catálogo de servicios del salón.
+ * Exporta un array de objetos (`SERVICIOS_DATA`) donde cada elemento contiene
+ * un identificador único, un icono de React, el título, la descripción y el precio base.
+ *
+ * ¿CON QUÉ ARCHIVOS SE CONECTA?
+ * - 'react-icons/*': Importa iconos vectoriales específicos para cada tipo de servicio
+ *   (PiScissors, HiOutlineSparkles, HiOutlinePaintBrush, GiComb, GiRazor, LuCrown).
+ * - Es importado y consumido por: 'src/pages/Servicios/Servicios.jsx'.
+ * ==============================================================================
+ */
+
 import { PiScissors } from 'react-icons/pi';
 import { HiOutlineSparkles, HiOutlinePaintBrush } from 'react-icons/hi2';
 import { GiComb, GiRazor } from 'react-icons/gi';
@@ -47,4 +63,3 @@ export const SERVICIOS_DATA = [
     precio: 'Desde 150€',
   },
 ];
-

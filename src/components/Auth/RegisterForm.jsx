@@ -1,16 +1,42 @@
+/**
+ * ==============================================================================
+ * COMPONENTE: RegisterForm.jsx
+ * ==============================================================================
+ * ¿QUÉ HACE ESTE COMPONENTE?
+ * Renderiza el formulario de registro de nuevos clientes. Gestiona en su estado
+ * local los campos de nombre completo, correo electrónico, contraseña y confirmación
+ * de contraseña (`formData`), gestionando en tiempo real la eliminación de errores
+ * al escribir y realizando la comprobación previa al envío con `validateRegisterForm`.
+ *
+ * ¿CON QUÉ ARCHIVOS SE CONECTA?
+ * - 'react': Emplea el hook `useState` para gestionar los datos del formulario y los errores.
+ * - '../../utils/validators': Importa `validateRegisterForm` para validar campos obligatorios,
+ *   formato de email, longitud mínima y coincidencia entre ambas contraseñas.
+ * - '../../pages/Auth/Auth.module.scss': Comparte estilos de formulario (.form, .field, .input, .error, etc.).
+ * - Es importado y renderizado por: 'src/pages/Auth/Auth.jsx'.
+ * ==============================================================================
+ */
+
 import { useState } from 'react';
 import { validateRegisterForm } from '../../utils/validators';
 import styles from '../../pages/Auth/Auth.module.scss';
 
 const RegisterForm = () => {
+  // Estado local para los campos del formulario de registro
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     password: '',
     confirmPassword: '',
   });
+
+  // Estado local para los mensajes de error por campo
   const [errors, setErrors] = useState({});
 
+  /**
+   * Manejador de cambios en los inputs:
+   * Sincroniza el valor del campo con el estado y limpia su mensaje de error si existía.
+   */
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
@@ -19,6 +45,10 @@ const RegisterForm = () => {
     }
   };
 
+  /**
+   * Manejador de envío:
+   * Ejecuta las validaciones de negocio y procede si no hay inconsistencias.
+   */
   const handleSubmit = (e) => {
     e.preventDefault();
     const { errors: validationErrors, isValid } = validateRegisterForm(formData);
@@ -31,6 +61,7 @@ const RegisterForm = () => {
 
   return (
     <form className={styles.form} onSubmit={handleSubmit} noValidate>
+      {/* Campo: Nombre completo */}
       <div className={styles.field}>
         <label className={styles.label} htmlFor="register-name">
           Nombre completo
@@ -47,6 +78,7 @@ const RegisterForm = () => {
         {errors.name && <span className={styles.error}>{errors.name}</span>}
       </div>
 
+      {/* Campo: Correo electrónico */}
       <div className={styles.field}>
         <label className={styles.label} htmlFor="register-email">
           Email
@@ -63,6 +95,7 @@ const RegisterForm = () => {
         {errors.email && <span className={styles.error}>{errors.email}</span>}
       </div>
 
+      {/* Campo: Contraseña */}
       <div className={styles.field}>
         <label className={styles.label} htmlFor="register-password">
           Contraseña
@@ -79,6 +112,7 @@ const RegisterForm = () => {
         {errors.password && <span className={styles.error}>{errors.password}</span>}
       </div>
 
+      {/* Campo: Confirmar contraseña */}
       <div className={styles.field}>
         <label className={styles.label} htmlFor="register-confirm">
           Confirmar contraseña
@@ -95,6 +129,7 @@ const RegisterForm = () => {
         {errors.confirmPassword && <span className={styles.error}>{errors.confirmPassword}</span>}
       </div>
 
+      {/* Botón de envío para dar de alta la cuenta */}
       <button type="submit" className={styles.submitBtn}>
         CREAR CUENTA
       </button>
@@ -103,4 +138,3 @@ const RegisterForm = () => {
 };
 
 export default RegisterForm;
-

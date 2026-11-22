@@ -1,3 +1,23 @@
+/**
+ * ==============================================================================
+ * PÁGINA: Servicios.jsx
+ * ==============================================================================
+ * ¿QUÉ HACE ESTA PÁGINA?
+ * Renderiza la vista completa del catálogo de servicios de peluquería y estética.
+ * Presenta una cabecera temática descriptiva, genera una cuadrícula dinámica
+ * mapeando la lista de servicios disponibles mediante tarjetas modulares (`ServiceCard`)
+ * y finaliza con una llamada a la acción (CTA) para consultas personalizadas.
+ *
+ * ¿CON QUÉ ARCHIVOS SE CONECTA?
+ * - '../../data/serviciosData': Importa la constante `SERVICIOS_DATA` que contiene
+ *   la información en bruto de cada servicio (id, icono, título, descripción, precio).
+ * - '../../components/Servicios/ServiceCard': Componente hijo encargado de la estructura
+ *   visual de cada tarjeta de servicio.
+ * - './Servicios.module.scss': Módulo de estilos SCSS específico para esta página (heroMini, grid, cta).
+ * - Es importado y renderizado por: 'src/App.jsx' en la ruta '/servicios'.
+ * ==============================================================================
+ */
+
 import { SERVICIOS_DATA } from '../../data/serviciosData';
 import ServiceCard from '../../components/Servicios/ServiceCard';
 import styles from './Servicios.module.scss';
@@ -5,7 +25,7 @@ import styles from './Servicios.module.scss';
 const Servicios = () => {
   return (
     <section className={styles.servicios}>
-      {/* Hero pequeño */}
+      {/* 1. Cabecera visual (Hero pequeño) de la sección de servicios */}
       <div className={styles.heroMini}>
         <p className={styles.subtitle}>LO QUE HACEMOS</p>
         <h1 className={styles.title}>
@@ -17,7 +37,7 @@ const Servicios = () => {
         </p>
       </div>
 
-      {/* Grid de servicios modulares */}
+      {/* 2. Cuadrícula (Grid) dinámica: Recorre el array de servicios y renderiza un ServiceCard por cada elemento */}
       <div className={styles.grid}>
         {SERVICIOS_DATA.map((servicio) => (
           <ServiceCard
@@ -30,7 +50,7 @@ const Servicios = () => {
         ))}
       </div>
 
-      {/* CTA inferior */}
+      {/* 3. Llamada a la acción inferior (CTA) para clientes con necesidades especiales */}
       <div className={styles.cta}>
         <p className={styles.ctaText}>¿No encuentras lo que buscas?</p>
         <a href="#" className={styles.ctaButton}>
